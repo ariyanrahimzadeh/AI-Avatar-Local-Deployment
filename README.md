@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/333797f0-f103-4373-90e5-a1021c9cc1a6
+
 # AI Avatar Local Deployment & Optimization 🚀
 
 This repository documents the local implementation and optimization of the **SadTalker** deep learning model. This module is a core component of my larger project: **"Automated PDF-to-Video Generation."**
